@@ -15,7 +15,7 @@ export function createPageMetadata({ title, description, path, locale = "en" }: 
   return {
     title,
     description,
-    alternates: { canonical: path, languages: { en: englishPath, th: thaiPath } },
+    alternates: { canonical: path, languages: { en: englishPath, th: thaiPath, "x-default": englishPath } },
     openGraph: { title, description, url: `${site.url}${path}`, siteName: site.companyName, type: "website", locale: locale === "th" ? "th_TH" : "en_US", alternateLocale: locale === "th" ? ["en_US"] : ["th_TH"] },
     twitter: { card: "summary_large_image", title, description },
   };

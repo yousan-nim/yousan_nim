@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   creator: site.founder,
   publisher: site.companyName,
   category: "Software development",
-  alternates: { canonical: "/", languages: { en: "/", th: "/th" } },
+  alternates: { canonical: "/", languages: { en: "/", th: "/th", "x-default": "/" } },
   openGraph: {
     title: "Software Development Company in Thailand | Yousan",
     description: site.description,
