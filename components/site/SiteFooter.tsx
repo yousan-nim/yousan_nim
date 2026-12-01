@@ -16,6 +16,7 @@ export function SiteFooter() {
         <a href={prefix || "/"} aria-label="Yousan home"><Logo /></a>
         <p>{copy.footer}</p>
         <nav aria-label={copy.companyLinks}>
+          <a href={`${prefix}/blog`}>{copy.blog}</a>
           <a href={`${prefix}/privacy`}>{copy.privacy}</a>
           <a href={`${prefix}/terms`}>{copy.terms}</a>
           <a href={site.github} target="_blank" rel="noreferrer">GitHub <ArrowUpRight className="icon" /></a>

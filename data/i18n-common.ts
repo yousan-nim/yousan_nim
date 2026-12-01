@@ -13,7 +13,7 @@ export function pathForLocale(pathname: string, locale: Locale) {
 export const commonCopy = {
   en: {
     shell: {
-      navigation: [["Services", "/services"], ["Work", "/work"], ["Process", "/process"], ["About", "/about"]],
+      navigation: [["Services", "/services"], ["Work", "/work"], ["Process", "/process"], ["About", "/about"], ["Blog", "/blog"]],
       startProject: "Discuss your needs",
       menu: "Menu",
       openMenu: "Open navigation menu",
@@ -27,6 +27,7 @@ export const commonCopy = {
       companyLinks: "Company and social links",
       privacy: "Privacy",
       terms: "Terms",
+      blog: "Blog",
       available: "Available worldwide",
       backToTop: "Back to top ↑",
       skip: "Skip to content",
@@ -54,7 +55,7 @@ export const commonCopy = {
   },
   th: {
     shell: {
-      navigation: [["บริการ", "/th/services"], ["ผลงาน", "/th/work"], ["ขั้นตอน", "/th/process"], ["เกี่ยวกับเรา", "/th/about"]],
+      navigation: [["บริการ", "/th/services"], ["ผลงาน", "/th/work"], ["ขั้นตอน", "/th/process"], ["เกี่ยวกับเรา", "/th/about"], ["บทความ", "/th/blog"]],
       startProject: "ปรึกษาเรา",
       menu: "เมนู",
       openMenu: "เปิดเมนูนำทาง",
@@ -68,6 +69,7 @@ export const commonCopy = {
       companyLinks: "ลิงก์บริษัทและโซเชียล",
       privacy: "ความเป็นส่วนตัว",
       terms: "ข้อกำหนด",
+      blog: "บทความ",
       available: "รับงานทั่วโลก",
       backToTop: "กลับด้านบน ↑",
       skip: "ข้ามไปยังเนื้อหา",
