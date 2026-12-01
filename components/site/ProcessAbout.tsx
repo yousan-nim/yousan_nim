@@ -1,3 +1,4 @@
+import { ArrowUpRight } from "@/components/site/Icons";
 import { process, technologies } from "@/data/site";
 
 export function ProcessAbout() {
@@ -6,9 +7,10 @@ export function ProcessAbout() {
       <section className="section" id="process">
         <div className="container process-layout">
           <div className="process-intro">
-            <p className="kicker">03 / The process</p>
+            <p className="kicker">03 / Delivery process</p>
             <h2>Clarity first. Working software early.</h2>
-            <p>No black box and no long wait for a grand reveal. Every phase has a concrete output and a visible decision.</p>
+            <p>No black box and no long wait for a grand reveal. Every phase has a concrete output, a visible decision, and an accountable owner.</p>
+            <a className="text-link process-link" href="/process">See the full delivery standard <ArrowUpRight className="icon" /></a>
           </div>
           <ol className="process-list">
             {process.map(([number, title, copy]) => (
@@ -20,16 +22,16 @@ export function ProcessAbout() {
 
       <section className="section about-section" id="about">
         <div className="container about-layout">
-          <div className="about-label"><p className="kicker">04 / The studio</p><span aria-hidden="true">Y</span></div>
+          <div className="about-label"><p className="kicker">04 / The company</p><span aria-hidden="true">Y</span></div>
           <div className="about-copy">
-            <h2>Small studio. Senior ownership. Fewer handoffs.</h2>
-            <p className="about-lead">Yousan is an independent product engineering studio led by Pongchanok Nuamteam, a full-stack developer and AI engineer based in Bangkok.</p>
+            <h2>Founder-led. Senior ownership. Fewer handoffs.</h2>
+            <p className="about-lead">Yousan is a software development company led by Pongchanok Nuamteam, a senior full-stack and AI engineer based in Thailand.</p>
             <div className="about-details">
-              <p>I work directly with founders and product teams—from shaping the first version to building the production system behind it. When a project needs more hands, I bring in a focused network of trusted collaborators.</p>
+              <div><p>Each engagement is led directly by the person responsible for the technical outcome. When scope requires more capacity, Yousan assembles a focused group of trusted design and engineering collaborators.</p><a className="about-link" href="/about">Meet the founder <ArrowUpRight className="icon" /></a></div>
               <dl>
-                <div><dt>Focus</dt><dd>Web / Mobile / AI</dd></div>
-                <div><dt>Based</dt><dd>Bangkok, Thailand</dd></div>
-                <div><dt>Working</dt><dd>Worldwide / Remote</dd></div>
+                <div><dt>Focus</dt><dd>Web / Mobile / AI / Cloud</dd></div>
+                <div><dt>Based</dt><dd>Samut Prakan, Thailand</dd></div>
+                <div><dt>Serving</dt><dd>Thailand / Worldwide</dd></div>
               </dl>
             </div>
           </div>

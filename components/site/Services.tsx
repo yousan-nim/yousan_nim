@@ -1,4 +1,5 @@
 import { services } from "@/data/site";
+import { ArrowUpRight } from "@/components/site/Icons";
 
 export function Services() {
   return (
@@ -19,9 +20,11 @@ export function Services() {
               <ul aria-label={`${service.title} capabilities`}>
                 {service.tags.map((tag) => <li key={tag}>{tag}</li>)}
               </ul>
+              <a className="card-link" href={`/services/${service.slug}`}>Explore service <ArrowUpRight className="icon" /></a>
             </article>
           ))}
         </div>
+        <div className="section-end"><a className="text-link" href="/services">View all software services <ArrowUpRight className="icon" /></a></div>
       </div>
     </section>
   );

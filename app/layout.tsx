@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { Header } from "@/components/site/Header";
+import { SiteFooter } from "@/components/site/SiteFooter";
 import { site } from "@/data/site";
 import "./globals.css";
 
@@ -90,7 +92,10 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       </head>
       <body className={`${sans.variable} ${mono.variable}`}>
         <JsonLd data={structuredData} />
-        {children}
+        <a className="skip-link" href="#main-content">Skip to content</a>
+        <Header />
+        <main id="main-content">{children}</main>
+        <SiteFooter />
       </body>
     </html>
   );
