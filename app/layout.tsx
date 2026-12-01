@@ -1,12 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import Navbar from "@/components/layout/NavBar";
-import BackgroundVideo from "@/components/layout/BackgroundVideo";
-import Preloader from "@/components/common/Preloader";
-import NextTopLoader from "nextjs-toploader";
-import FloatingAction from "@/components/common/FloatingAction";
-import { I18nProvider } from "@/lib/i18n/I18nProvider";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -18,92 +12,56 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const SITE_URL = "https://yousan-nim.com";
+const siteUrl = "https://yousan-nim.com";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(SITE_URL),
+  metadataBase: new URL(siteUrl),
   title: {
-    default: "Yousan Nim – Full‑Stack Developer",
-    template: "%s | Yousan Nim",
+    default: "Yousan — Product Engineering Studio",
+    template: "%s | Yousan",
   },
   description:
-    "I’m a full‑stack developer building high‑quality web applications and websites. Hire me to plan, design, and develop performant, scalable products.",
+    "An independent software studio building web platforms, mobile products, and AI experiences from strategy to production.",
   keywords: [
-    "Yousan Nim",
-    "Full‑Stack Developer",
-    "Web Developer",
-    "Frontend",
-    "Backend",
-    "Next.js",
-    "React",
-    "Node.js",
-    "Hire developer",
-    "Web application",
-    "Website development",
+    "software studio",
+    "product engineering",
+    "web application development",
+    "AI development",
+    "Next.js developer",
+    "Bangkok software developer",
   ],
-  authors: [{ name: "Yousan Nim" }],
-  creator: "Yousan Nim",
-  publisher: "Yousan Nim",
-  category: "Technology",
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      "max-video-preview": -1,
-      "max-image-preview": "large",
-      "max-snippet": -1,
-    },
-  },
-  alternates: {
-    canonical: "/",
-  },
+  authors: [{ name: "Pongchanok Nuamteam", url: siteUrl }],
+  creator: "Pongchanok Nuamteam",
+  alternates: { canonical: "/" },
   openGraph: {
-    title: "Yousan Nim – Full‑Stack Developer",
-    description:
-      "Full‑stack developer for hire. I build applications and websites with modern stacks (Next.js, React, Node.js).",
-    siteName: "Yousan Nim",
+    title: "Yousan — Product Engineering Studio",
+    description: "Strategy, design, and engineering for ambitious digital products.",
+    url: siteUrl,
+    siteName: "Yousan",
     locale: "en_US",
     type: "website",
-    images: [
-      {
-        url: "/globe.svg",
-        width: 1200,
-        height: 630,
-        alt: "Yousan Nim – Full‑Stack Developer",
-      },
-    ],
   },
   twitter: {
-    card: "summary_large_image",
-    title: "Yousan Nim – Full‑Stack Developer",
-    description:
-      "Full‑stack developer for hire. I build applications and websites with modern stacks (Next.js, React, Node.js).",
-    images: ["/globe.svg"],
+    card: "summary",
+    title: "Yousan — Product Engineering Studio",
+    description: "Strategy, design, and engineering for ambitious digital products.",
   },
 };
 
-const jsonLd = {
+const structuredData = {
   "@context": "https://schema.org",
-  "@type": "Person",
-  name: "Pongchanok Nuamteam",
-  alternateName: "Yousan Nim",
-  url: SITE_URL,
-  jobTitle: "Full-Stack Developer & AI Engineer",
+  "@type": "ProfessionalService",
+  name: "Yousan",
+  url: siteUrl,
   description:
-    "Full-stack developer building high-quality web applications, CMS platforms, and AI-driven assistants with Next.js, React, and OpenAI/RAG pipelines.",
-  knowsAbout: [
-    "Next.js",
-    "React",
-    "TypeScript",
-    "Node.js",
-    "AI",
-    "RAG",
-    "MongoDB",
-    "Docker",
-    "Kubernetes",
-  ],
+    "An independent product engineering studio for web, mobile, and AI products.",
+  founder: {
+    "@type": "Person",
+    name: "Pongchanok Nuamteam",
+    alternateName: "Yousan Nim",
+    jobTitle: "Full-stack Developer & AI Engineer",
+  },
+  areaServed: "Worldwide",
   sameAs: [
     "https://github.com/yousan-nim",
     "https://www.linkedin.com/in/yousan-nim/",
@@ -117,21 +75,12 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased bg-[#121212] min-h-screen overflow-x-hidden relative`}
-      >
+      <body className={`${geistSans.variable} ${geistMono.variable}`}>
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
         />
-        <I18nProvider>
-          <NextTopLoader color="#a855f7" showSpinner={false} />
-          <Preloader />
-          <BackgroundVideo defaultSrc="/bg/238264.mp4" />
-          <FloatingAction />
-          <Navbar />
-          {children}
-        </I18nProvider>
+        {children}
       </body>
     </html>
   );
