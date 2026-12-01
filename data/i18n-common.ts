@@ -7,6 +7,7 @@ export function localeFromPath(pathname: string): Locale {
 export function pathForLocale(pathname: string, locale: Locale) {
   const englishPath = pathname === "/th" ? "/" : pathname.replace(/^\/th(?=\/)/, "");
   if (locale === "en") return englishPath || "/";
+  if (englishPath.startsWith("/blog/")) return "/th/blog";
   return englishPath === "/" ? "/th" : `/th${englishPath}`;
 }
 

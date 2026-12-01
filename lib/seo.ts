@@ -7,16 +7,17 @@ type PageMetadata = {
   description: string;
   path: string;
   locale?: Locale;
+  localized?: boolean;
 };
 
-export function createPageMetadata({ title, description, path, locale = "en" }: PageMetadata): Metadata {
+export function createPageMetadata({ title, description, path, locale = "en", localized = true }: PageMetadata): Metadata {
   const englishPath = locale === "th" ? (path === "/th" ? "/" : path.replace(/^\/th/, "")) : path;
   const thaiPath = englishPath === "/" ? "/th" : `/th${englishPath}`;
   return {
     title,
     description,
-    alternates: { canonical: path, languages: { en: englishPath, th: thaiPath, "x-default": englishPath } },
-    openGraph: { title, description, url: `${site.url}${path}`, siteName: site.companyName, type: "website", locale: locale === "th" ? "th_TH" : "en_US", alternateLocale: locale === "th" ? ["en_US"] : ["th_TH"] },
+    alternates: localized ? { canonical: path, languages: { en: englishPath, th: thaiPath, "x-default": englishPath } } : { canonical: path },
+    openGraph: { title, description, url: `${site.url}${path}`, siteName: site.companyName, type: "website", locale: locale === "th" ? "th_TH" : "en_US", alternateLocale: localized ? (locale === "th" ? ["en_US"] : ["th_TH"]) : undefined },
     twitter: { card: "summary_large_image", title, description },
   };
 }

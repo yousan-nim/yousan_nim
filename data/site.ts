@@ -176,7 +176,7 @@ export const founderExperience = [
 
 export const technologies = ["TypeScript", "Next.js", "React", "React Native", "Node.js", "Python", "PostgreSQL", "OpenAI", "Docker", "Kubernetes", "AWS", "GCP"] as const;
 
-export const publicRoutes = ["", "/services", ...services.map((service) => `/services/${service.slug}`), "/work", ...projects.map((project) => `/work/${project.slug}`), "/process", "/about", "/contact", "/privacy", "/terms"] as const;
+export const publicRoutes = ["", "/services", ...services.map((service) => `/services/${service.slug}`), "/work", ...projects.map((project) => `/work/${project.slug}`), "/process", "/about", "/contact", "/blog", "/privacy", "/terms"] as const;
 
 export function getService(slug: string) { return services.find((service) => service.slug === slug); }
 export function getProject(slug: string) { return projects.find((project) => project.slug === slug); }
