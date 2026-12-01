@@ -515,7 +515,7 @@ footer { border-top: 1px solid var(--footer-line); background: var(--footer-bg);
   .hero-system li { padding: .65rem; }
   .hero-system li small { display: none; }
   .proof-strip dl { grid-template-columns: 1fr; }
-  .proof-strip dl div { display: grid; padding-block: .75rem; border-top: 1px solid var(--line); grid-template-columns: 7rem 1fr; align-items: baseline; }
+  .proof-strip dl div { display: grid; padding-block: .75rem; border-top: 1px solid var(--line); grid-template-columns: 1fr; align-items: baseline; gap: .35rem; }
   .proof-strip dd { max-width: none; }
   .section { padding-block: 6.5rem; }
   .section-heading { gap: 1.5rem; }
