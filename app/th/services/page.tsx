@@ -7,8 +7,8 @@ import { services } from "@/data/site";
 import { createPageMetadata } from "@/lib/seo";
 
 export const metadata = createPageMetadata({
-  title: "บริการพัฒนาซอฟต์แวร์",
-  description: "บริการวางแผนผลิตภัณฑ์ พัฒนา Web Application, Mobile, IoT, AI, Cloud และดูแลซอฟต์แวร์ต่อเนื่องโดย Yousan",
+  title: "บริการที่ปรึกษาและพัฒนาซอฟต์แวร์",
+  description: "บริการที่ปรึกษาและพัฒนา Web Application, CRM, CMS, PMS, Mobile, IoT, AI Product, AI Chatbot, Cloud, Server และ DevOps โดย Yousan",
   path: "/th/services",
   locale: "th",
 });
@@ -16,7 +16,7 @@ export const metadata = createPageMetadata({
 export default function ThaiServicesPage() {
   return (
     <>
-      <PageHero eyebrow="บริการพัฒนาซอฟต์แวร์" title={<>พาร์ตเนอร์ด้านวิศวกรรมตั้งแต่ <em>ไอเดียจนถึงการใช้งานจริง</em></>} intro="Yousan รวมการคิดเชิงผลิตภัณฑ์ วิศวกรรม Full-stack, Applied AI และการส่งมอบระบบ Production เพื่อพาทีมจากโจทย์ที่ยังไม่ชัดไปสู่ซอฟต์แวร์ที่พร้อมใช้งาน" />
+      <PageHero eyebrow="ที่ปรึกษาเทคโนโลยีและพัฒนาซอฟต์แวร์" title={<>จากโจทย์ขององค์กร สู่ <em>เทคโนโลยีที่ใช้ได้จริง</em></>} intro="Yousan ช่วยองค์กรค้นหาว่าเทคโนโลยีสร้างคุณค่าได้ตรงไหน เลือกแนวทางที่เหมาะสม และส่งมอบ Solution ตั้งแต่ Web, Mobile และ IoT ไปจนถึง AI, Business Platform, Cloud และ Server" />
       <section className="content-section">
         <div className="container service-directory">
           {services.map((rawService) => {

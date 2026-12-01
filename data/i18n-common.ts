@@ -14,7 +14,7 @@ export const commonCopy = {
   en: {
     shell: {
       navigation: [["Services", "/services"], ["Work", "/work"], ["Process", "/process"], ["About", "/about"]],
-      startProject: "Start a project",
+      startProject: "Discuss your needs",
       menu: "Menu",
       openMenu: "Open navigation menu",
       primaryNavigation: "Primary navigation",
@@ -37,7 +37,7 @@ export const commonCopy = {
         title: "Turn business needs",
         emphasis: "into technology that works.",
         intro: "Yousan helps organizations of every size begin using or improve technology—from consulting and solution planning to web, mobile, IoT, AI, cloud, and production support.",
-        primary: "Start a project",
+        primary: "Discuss your needs",
         secondary: "Explore selected work",
         proofLabel: "Founder-led / Working worldwide",
         stats: [["Since 2021", "Software engineering and applied AI experience"], ["~8s → ~2s", "Measured worst-case API latency improvement"], ["iOS + Android", "Connected healthcare product shipped to both stores"]],
@@ -49,13 +49,13 @@ export const commonCopy = {
       engagements: { kicker: "05 / Ways to work together", title: "Choose the engagement that matches the decision.", intro: "Start with clarity, a defined build, or ongoing engineering capacity. Scope, ownership, milestones, and commercial terms are written down before delivery begins." },
       standards: { kicker: "06 / Engineering standard", title: "Built to be operated, understood, and improved.", intro: "Reliable software is more than a feature list. The delivery system covers quality, security, deployment, documentation, and ownership from the start." },
       faq: { kicker: "07 / Before we start", title: "Clear answers before the first proposal." },
-      contact: { kicker: "08 / Start a conversation", title: "Have a product that needs to work?", intro: "Share the challenge, current stage, timeline, and what a successful outcome looks like. You will hear directly from the engineer leading the work.", link: "Tell us about the project", orEmail: "Or email" },
+      contact: { kicker: "08 / Start a conversation", title: "Need help choosing or building technology?", intro: "Share the challenge, current stage, and what a successful outcome looks like. We can begin with consultation, a defined build, or improvement of an existing system.", link: "Tell us about the challenge", orEmail: "Or email" },
     },
   },
   th: {
     shell: {
       navigation: [["บริการ", "/th/services"], ["ผลงาน", "/th/work"], ["ขั้นตอน", "/th/process"], ["เกี่ยวกับเรา", "/th/about"]],
-      startProject: "เริ่มโปรเจกต์",
+      startProject: "ปรึกษาเรา",
       menu: "เมนู",
       openMenu: "เปิดเมนูนำทาง",
       primaryNavigation: "เมนูหลัก",
@@ -78,7 +78,7 @@ export const commonCopy = {
         title: "เปลี่ยนโจทย์องค์กร",
         emphasis: "ให้เป็นเทคโนโลยีที่ใช้ได้จริง",
         intro: "Yousan ช่วยองค์กรทุกขนาดเริ่มใช้และต่อยอดเทคโนโลยี ตั้งแต่ให้คำปรึกษาและวางแผนระบบ ไปจนถึงพัฒนา Web, Mobile, IoT, AI, Cloud และดูแลระบบ Production",
-        primary: "เริ่มโปรเจกต์",
+        primary: "ปรึกษาเรา",
         secondary: "ดูผลงานที่คัดสรร",
         proofLabel: "Founder-led / ทำงานได้ทั่วโลก",
         stats: [["ตั้งแต่ปี 2021", "ประสบการณ์ด้านวิศวกรรมซอฟต์แวร์และ Applied AI"], ["~8s → ~2s", "ลดเวลา API ในกรณีที่ช้าที่สุดจากการวัดจริง"], ["iOS + Android", "ส่งมอบแอปสุขภาพที่เชื่อมต่ออุปกรณ์บนทั้งสองแพลตฟอร์ม"]],
@@ -90,7 +90,7 @@ export const commonCopy = {
       engagements: { kicker: "05 / รูปแบบการทำงาน", title: "เลือกรูปแบบการทำงานให้ตรงกับสิ่งที่ต้องตัดสินใจ", intro: "เริ่มได้ตั้งแต่การทำให้โจทย์ชัดเจน การสร้างผลิตภัณฑ์ตามขอบเขต หรือการมีทีมวิศวกรรมดูแลต่อเนื่อง โดยกำหนดขอบเขต ผู้รับผิดชอบ Milestone และเงื่อนไขทางธุรกิจก่อนเริ่มงาน" },
       standards: { kicker: "06 / มาตรฐานวิศวกรรม", title: "สร้างให้ใช้งาน เข้าใจ และพัฒนาต่อได้", intro: "ซอฟต์แวร์ที่เชื่อถือได้มีมากกว่ารายการฟีเจอร์ ระบบการส่งมอบครอบคลุมคุณภาพ ความปลอดภัย Deployment เอกสาร และความเป็นเจ้าของตั้งแต่ต้น" },
       faq: { kicker: "07 / ก่อนเริ่มงาน", title: "ตอบคำถามสำคัญให้ชัดก่อนข้อเสนอฉบับแรก" },
-      contact: { kicker: "08 / เริ่มพูดคุย", title: "มีผลิตภัณฑ์ที่ต้องสร้างหรือปรับปรุงใช่ไหม?", intro: "เล่าปัญหา สถานะปัจจุบัน ระยะเวลา และผลลัพธ์ที่ต้องการ คุณจะได้รับคำตอบโดยตรงจากวิศวกรที่จะเป็นผู้นำงาน", link: "เล่าโปรเจกต์ให้เราฟัง", orEmail: "หรือส่งอีเมล" },
+      contact: { kicker: "08 / เริ่มพูดคุย", title: "ต้องการคำแนะนำหรือทีมพัฒนาเทคโนโลยีใช่ไหม?", intro: "เล่าปัญหา สถานะปัจจุบัน และผลลัพธ์ที่ต้องการ เราเริ่มได้จากการให้คำปรึกษา การพัฒนาระบบตามขอบเขต หรือการปรับปรุงระบบเดิม", link: "เล่าโจทย์ขององค์กรให้เราฟัง", orEmail: "หรือส่งอีเมล" },
     },
   },
 } as const;

@@ -7,7 +7,7 @@ import { createPageMetadata } from "@/lib/seo";
 
 export const metadata = createPageMetadata({
   title: "About Yousan Software Studio",
-  description: "Meet Pongchanok Nuamteam, founder and lead software engineer at Yousan, with experience across web, mobile, IoT, AI research, LLM, RAG, and cloud delivery.",
+  description: "Meet the founder-led software consulting and development team helping organizations adopt web, mobile, IoT, AI, cloud, and server technology.",
   path: "/about",
 });
 
@@ -29,7 +29,7 @@ export default function AboutPage() {
   return (
     <>
       <JsonLd data={personJsonLd} />
-      <PageHero eyebrow="About the company" title={<>A software company with <em>engineering at the center.</em></>} intro="Yousan is a founder-led software development company based in Samut Prakan, Thailand, serving teams in Thailand and worldwide." />
+      <PageHero eyebrow="About the team" title={<>Technology consulting with <em>engineering at the center.</em></>} intro="Yousan is a founder-led software consulting and development team based in Samut Prakan, helping organizations of every size adopt and improve technology." />
       <section className="section founder-section">
         <div className="container founder-layout">
           <div className="founder-mark" aria-hidden="true">PN</div>
@@ -37,7 +37,7 @@ export default function AboutPage() {
             <p className="kicker">Founder &amp; lead engineer</p>
             <h2>Pongchanok Nuamteam</h2>
             <p className="founder-lead">Senior full-stack developer and AI engineer with software development and research experience since 2021.</p>
-            <div className="founder-columns"><p>Pongchanok has delivered production web and mobile applications, IoT platforms, enterprise APIs, AI assistants, RAG systems, and cloud delivery pipelines. His work spans hands-on engineering and technical leadership, including leading a three-engineer product team from discovery to deployment.</p><p>Yousan is structured so clients work directly with the person accountable for technical decisions. Trusted specialists join when a project requires additional product design or engineering capacity.</p></div>
+            <div className="founder-columns"><p>Pongchanok has delivered production web and mobile applications, IoT platforms, enterprise APIs, AI assistants, RAG systems, and cloud delivery pipelines. That experience connects early technology decisions with the realities of building, launching, and operating software.</p><p>Yousan is structured so organizations work directly with the person accountable for the recommendation and technical outcome. Trusted specialists join when a project requires additional product, design, or engineering capacity.</p></div>
             <div className="social-actions"><a href={site.linkedin} target="_blank" rel="noreferrer">LinkedIn <ArrowUpRight className="icon" /></a><a href={site.github} target="_blank" rel="noreferrer">GitHub <ArrowUpRight className="icon" /></a></div>
           </div>
         </div>

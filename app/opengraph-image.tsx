@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Yousan Software Studio — web, mobile, and AI product development";
+export const alt = "Yousan — software consulting and development for organizations adopting technology";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -24,8 +24,8 @@ export default function OpenGraphImage() {
         Yousan Software Studio
       </div>
       <div style={{ display: "flex", flexDirection: "column", gap: 26 }}>
-        <div style={{ color: "#d6ff57", display: "flex", fontSize: 24, letterSpacing: 3, textTransform: "uppercase" }}>Software development company</div>
-        <div style={{ display: "flex", fontSize: 72, fontWeight: 650, letterSpacing: -4, lineHeight: 1.02, maxWidth: 940 }}>Web, mobile &amp; AI products built for real operations.</div>
+        <div style={{ color: "#d6ff57", display: "flex", fontSize: 24, letterSpacing: 3, textTransform: "uppercase" }}>Software consulting &amp; development</div>
+        <div style={{ display: "flex", fontSize: 72, fontWeight: 650, letterSpacing: -4, lineHeight: 1.02, maxWidth: 940 }}>Turn business needs into technology that works.</div>
       </div>
       <div style={{ color: "#aab0a1", display: "flex", fontSize: 24, justifyContent: "space-between" }}>
         <span>Thailand / Worldwide</span>

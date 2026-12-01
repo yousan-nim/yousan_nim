@@ -28,7 +28,7 @@ const languageScript = `
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "Software Development Company in Thailand | Yousan",
+    default: "Software Consulting & Development in Thailand | Yousan",
     template: "%s | Yousan",
   },
   description: site.description,
@@ -36,10 +36,10 @@ export const metadata: Metadata = {
   authors: [{ name: site.founder, url: `${site.url}/about` }],
   creator: site.founder,
   publisher: site.companyName,
-  category: "Software development",
+  category: "Software consulting and development",
   alternates: { canonical: "/", languages: { en: "/", th: "/th", "x-default": "/" } },
   openGraph: {
-    title: "Software Development Company in Thailand | Yousan",
+    title: "Software Consulting & Development in Thailand | Yousan",
     description: site.description,
     url: site.url,
     siteName: site.companyName,
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Software Development Company in Thailand | Yousan",
+    title: "Software Consulting & Development in Thailand | Yousan",
     description: site.description,
   },
   robots: { index: true, follow: true },

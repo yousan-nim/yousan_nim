@@ -5,8 +5,8 @@ import { site } from "@/data/site";
 import { createPageMetadata } from "@/lib/seo";
 
 export const metadata = createPageMetadata({
-  title: "Contact a Software Development Company",
-  description: "Discuss a web, mobile, AI, IoT, cloud, or software modernization project directly with Yousan's founder and lead engineer.",
+  title: "Contact a Software Consulting Team",
+  description: "Discuss how your organization can adopt or improve web, mobile, IoT, AI, business platform, cloud, or server technology with Yousan.",
   path: "/contact",
 });
 
@@ -22,7 +22,7 @@ export default function ContactPage() {
   return (
     <>
       <JsonLd data={contactJsonLd} />
-      <PageHero eyebrow="Start a software project" title={<>Tell us what needs to <em>exist or improve.</em></>} intro="Share enough context to understand the problem, urgency, and desired outcome. You will receive a direct response from the engineer who would lead the work." />
+      <PageHero eyebrow="Start with a technology challenge" title={<>Tell us what your organization needs to <em>start or improve.</em></>} intro="You do not need to arrive with a finished technical specification. Share the current situation, the people or process affected, and the result you want to create." />
       <section className="content-section contact-page-section">
         <div className="container contact-page-layout">
           <aside><p className="kicker">Direct contact</p><h2>Start with the problem.</h2><p>A polished specification is not required. A useful first message explains the current situation, who is affected, and what success would change.</p><dl><div><dt>Email</dt><dd><a href={`mailto:${site.email}`}>{site.email}</a></dd></div><div><dt>Based</dt><dd>{site.location}</dd></div><div><dt>Serving</dt><dd>{site.serviceArea}</dd></div><div><dt>Response</dt><dd>Directly from the founder</dd></div></dl></aside>

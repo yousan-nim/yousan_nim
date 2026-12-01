@@ -2,8 +2,8 @@ import { HomeContent } from "@/components/site/HomeContent";
 import { createPageMetadata } from "@/lib/seo";
 
 export const metadata = createPageMetadata({
-  title: "บริษัทพัฒนาซอฟต์แวร์ Web, Mobile และ AI",
-  description: "Yousan บริษัทพัฒนาซอฟต์แวร์ในประเทศไทย รับออกแบบและพัฒนา Web Application, Mobile App, AI, IoT และระบบ Cloud ตั้งแต่วางแผนจนถึง Production",
+  title: "ที่ปรึกษาและพัฒนาซอฟต์แวร์สำหรับองค์กร",
+  description: "Yousan ช่วยองค์กรทุกขนาดเริ่มใช้และยกระดับเทคโนโลยี ด้วยบริการที่ปรึกษาและพัฒนา Web Application, Mobile, IoT, AI Chatbot, Cloud, Server และ Business Platform",
   path: "/th",
   locale: "th",
 });
