@@ -12,7 +12,6 @@ const nextConfig: NextConfig = {
         destination: "https://yousan-nim.com/:path*",
         permanent: true,
       },
-      { source: "/blogs/:path*", destination: "/work", permanent: true },
       { source: "/yourEnergy", destination: "/work", permanent: true },
       { source: "/cv/:path*", destination: "/about", permanent: true },
     ];
