@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const rawService = getService((await params).slug);
   if (!rawService) return {};
   const service = localizeService(rawService, "th");
-  return createPageMetadata({ title: `${service.seoTitle}ในประเทศไทย`, description: service.intro, path: `/th/services/${service.slug}`, locale: "th" });
+  return createPageMetadata({ title: `${service.seoTitle} ในประเทศไทย`, description: service.intro, path: `/th/services/${service.slug}`, locale: "th" });
 }
 
 export default async function ThaiServicePage({ params }: Props) {
