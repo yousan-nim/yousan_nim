@@ -1,18 +1,22 @@
 import { engagements } from "@/data/site";
+import { commonCopy, type Locale } from "@/data/i18n-common";
+import { localizedEngagements } from "@/data/i18n-content";
 
-export function Engagements() {
+export function Engagements({ locale = "en" }: { locale?: Locale }) {
+  const copy = commonCopy[locale].home.engagements;
+  const items = locale === "th" ? localizedEngagements.th : engagements;
   return (
     <section className="section engagement-section" id="engagements">
       <div className="container">
         <div className="section-heading">
-          <p className="kicker">05 / Ways to work together</p>
+          <p className="kicker">{copy.kicker}</p>
           <div>
-            <h2>Choose the engagement that matches the decision.</h2>
-            <p>Start with clarity, a defined build, or ongoing engineering capacity. Scope, ownership, milestones, and commercial terms are written down before delivery begins.</p>
+            <h2>{copy.title}</h2>
+            <p>{copy.intro}</p>
           </div>
         </div>
         <div className="engagement-grid">
-          {engagements.map((engagement, index) => (
+          {items.map((engagement, index) => (
             <article key={engagement.title}>
               <span>0{index + 1}</span>
               <h3>{engagement.title}</h3>

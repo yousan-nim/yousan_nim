@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { commonCopy, type Locale } from "@/data/i18n-common";
 
 type Theme = "dark" | "light";
 
@@ -16,7 +17,7 @@ function applyTheme(theme: Theme) {
   }
 }
 
-export function ThemeToggle() {
+export function ThemeToggle({ locale = "en" }: { locale?: Locale }) {
   const [theme, setTheme] = useState<Theme>("dark");
 
   useEffect(() => {
@@ -24,17 +25,19 @@ export function ThemeToggle() {
   }, []);
 
   const nextTheme = theme === "dark" ? "light" : "dark";
+  const copy = commonCopy[locale].shell;
+  const nextLabel = nextTheme === "light" ? copy.themeLight : copy.themeDark;
 
   return (
     <button
-      aria-label={`Switch to ${nextTheme} theme`}
+      aria-label={`${copy.switchTheme} ${nextLabel}`}
       aria-pressed={theme === "light"}
       className="theme-toggle"
       onClick={() => {
         applyTheme(nextTheme);
         setTheme(nextTheme);
       }}
-      title={`Switch to ${nextTheme} theme`}
+      title={`${copy.switchTheme} ${nextLabel}`}
       type="button"
     >
       <span className="theme-toggle-track" aria-hidden="true">
@@ -47,7 +50,7 @@ export function ThemeToggle() {
         </svg>
         <span className="theme-toggle-thumb" />
       </span>
-      <span className="theme-toggle-label">{theme === "dark" ? "Light" : "Dark"}</span>
+      <span className="theme-toggle-label">{theme === "dark" ? copy.themeLight : copy.themeDark}</span>
     </button>
   );
 }

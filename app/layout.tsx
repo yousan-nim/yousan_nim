@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Header } from "@/components/site/Header";
+import { LocalizedSkipLink } from "@/components/site/LocalizedSkipLink";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { site } from "@/data/site";
 import "./globals.css";
@@ -17,6 +18,12 @@ const themeScript = `
     } catch (_) {}
   })();
 `;
+const languageScript = `
+  (function () {
+    var path = window.location.pathname;
+    document.documentElement.lang = path === "/th" || path.indexOf("/th/") === 0 ? "th" : "en";
+  })();
+`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -30,7 +37,7 @@ export const metadata: Metadata = {
   creator: site.founder,
   publisher: site.companyName,
   category: "Software development",
-  alternates: { canonical: "/" },
+  alternates: { canonical: "/", languages: { en: "/", th: "/th" } },
   openGraph: {
     title: "Software Development Company in Thailand | Yousan",
     description: site.description,
@@ -79,7 +86,7 @@ const structuredData = {
       name: site.companyName,
       url: site.url,
       publisher: { "@id": `${site.url}/#organization` },
-      inLanguage: "en",
+      inLanguage: ["en", "th"],
     },
   ],
 };
@@ -88,11 +95,12 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="en" data-theme="dark" suppressHydrationWarning>
       <head>
+        <script dangerouslySetInnerHTML={{ __html: languageScript }} />
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
       <body className={`${sans.variable} ${mono.variable}`}>
         <JsonLd data={structuredData} />
-        <a className="skip-link" href="#main-content">Skip to content</a>
+        <LocalizedSkipLink />
         <Header />
         <main id="main-content">{children}</main>
         <SiteFooter />
