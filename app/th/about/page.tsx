@@ -31,7 +31,7 @@ export default function ThaiAboutPage() {
   return (
     <>
       <JsonLd data={personJsonLd} />
-      <PageHero eyebrow="เกี่ยวกับทีม" title={<>คำปรึกษาด้านเทคโนโลยีที่มี <em>วิศวกรรมเป็นหัวใจ</em></>} intro="Yousan คือทีมที่ปรึกษาและพัฒนาซอฟต์แวร์แบบ founder-led ในสมุทรปราการ ช่วยองค์กรทุกขนาดเริ่มใช้และยกระดับเทคโนโลยี" />
+      <PageHero eyebrow="เกี่ยวกับทีม" title={<>คำปรึกษาด้านเทคโนโลยีที่มี <em>วิศวกรรมเป็นหัวใจ</em></>} intro="Yousan คือทีมที่ปรึกษาและพัฒนาซอฟต์แวร์แบบ founder-led ในกรุงเทพฯ ช่วยองค์กรทุกขนาดเริ่มใช้และยกระดับเทคโนโลยี" />
       <section className="section founder-section">
         <div className="container founder-layout">
           <div className="founder-mark" aria-hidden="true">PN</div>

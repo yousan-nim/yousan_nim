@@ -29,7 +29,7 @@ export default function AboutPage() {
   return (
     <>
       <JsonLd data={personJsonLd} />
-      <PageHero eyebrow="About the team" title={<>Technology consulting with <em>engineering at the center.</em></>} intro="Yousan is a founder-led software consulting and development team based in Samut Prakan, helping organizations of every size adopt and improve technology." />
+      <PageHero eyebrow="About the team" title={<>Technology consulting with <em>engineering at the center.</em></>} intro="Yousan is a founder-led software consulting and development team based in Bangkok, helping organizations of every size adopt and improve technology." />
       <section className="section founder-section">
         <div className="container founder-layout">
           <div className="founder-mark" aria-hidden="true">PN</div>

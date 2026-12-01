@@ -22,7 +22,7 @@ export function SiteFooter() {
           <a href={site.linkedin} target="_blank" rel="noreferrer">LinkedIn <ArrowUpRight className="icon" /></a>
         </nav>
       </div>
-      <div className="container footer-bottom"><span>© {new Date().getFullYear()} {site.companyName}</span><span>{locale === "th" ? "สมุทรปราการ ประเทศไทย" : site.location} / {copy.available}</span><a href="#top">{copy.backToTop}</a></div>
+      <div className="container footer-bottom"><span>© {new Date().getFullYear()} {site.companyName}</span><span>{locale === "th" ? "กรุงเทพฯ ประเทศไทย" : site.location} / {copy.available}</span><a href="#top">{copy.backToTop}</a></div>
     </footer>
   );
 }
