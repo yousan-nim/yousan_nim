@@ -4,7 +4,7 @@ export const site = {
   url: "https://yousan-nim.com",
   email: "pongchanok.nt@gmail.com",
   description:
-    "A software consulting and development team helping organizations adopt technology through web and mobile applications, IoT, AI products, business platforms, cloud, and server solutions.",
+    "A software consulting and development team helping organizations adopt web, mobile, IoT, AI, business platform, cloud, and server technology.",
   location: "Samut Prakan, Thailand",
   serviceArea: "Thailand and worldwide",
   founder: "Pongchanok Nuamteam",
