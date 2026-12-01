@@ -6,49 +6,54 @@ type ProjectSlug = (typeof projects)[number]["slug"];
 
 const thaiServices: Record<ServiceSlug, {
   title: string; seoTitle: string; copy: string; intro: string;
-  fit: string[]; deliverables: string[]; outcomes: string[];
+  tags: string[]; fit: string[]; deliverables: string[]; outcomes: string[];
 }> = {
   "product-discovery": {
-    title: "วางแผนผลิตภัณฑ์",
-    seoTitle: "วางแผนผลิตภัณฑ์และ MVP",
-    copy: "เปลี่ยนไอเดียหรือปัญหาในการทำงานให้เป็นขอบเขต แผนเทคนิค และ Roadmap ที่พร้อมนำไปสร้างจริง",
-    intro: "บริการระยะสั้นที่เน้นการตัดสินใจ สำหรับทีมที่ต้องการความชัดเจนก่อนลงทุนพัฒนาซอฟต์แวร์เต็มรูปแบบ",
-    fit: ["ผลิตภัณฑ์ใหม่ต้องการกำหนดเวอร์ชันแรกที่สมเหตุสมผล", "กระบวนการทำงานเดิมต้องถูกทำความเข้าใจก่อนทำ Automation", "ตัวเลือกทางเทคนิค ความเสี่ยง หรือผู้รับผิดชอบยังไม่ชัดเจน"],
-    deliverables: ["นิยามปัญหาและแผนภาพขั้นตอนของผู้ใช้", "ขอบเขต MVP และเกณฑ์รับมอบที่จัดลำดับแล้ว", "สถาปัตยกรรมระบบและแผน Integration", "Roadmap ความเสี่ยง และข้อเสนอด้านต้นทุน"],
-    outcomes: ["ขอบเขตที่พร้อมพัฒนา", "ลดสมมติฐานที่มีต้นทุนสูง", "แผนส่งมอบที่ทุกฝ่ายเข้าใจตรงกัน"],
+    title: "ที่ปรึกษาเทคโนโลยีและวางแผนระบบ",
+    seoTitle: "ที่ปรึกษาเทคโนโลยีและวางแผนซอฟต์แวร์",
+    copy: "ค้นหาว่าเทคโนโลยีสร้างคุณค่าให้ธุรกิจได้ตรงไหน แล้วเปลี่ยนโอกาสนั้นเป็นแนวทาง ขอบเขต และ Roadmap ที่นำไปทำจริงได้",
+    intro: "บริการให้คำปรึกษาที่เน้นการตัดสินใจ สำหรับองค์กรที่กำลังเริ่มใช้เทคโนโลยี ปรับปรุงงานที่ทำด้วยมือ หรือวางแผนผลิตภัณฑ์ซอฟต์แวร์ใหม่",
+    tags: ["ที่ปรึกษาเทคโนโลยี", "ออกแบบ Solution", "Roadmap"],
+    fit: ["องค์กรต้องการเริ่มใช้เทคโนโลยีแต่ยังไม่แน่ใจว่าควรเริ่มตรงไหน", "กระบวนการที่ทำด้วยมือต้องถูกทำความเข้าใจก่อนเลือกหรือพัฒนาระบบ", "ทางเลือกของ Solution ความเสี่ยง งบประมาณ หรือผู้รับผิดชอบยังไม่ชัดเจน"],
+    deliverables: ["ประเมินเป้าหมายธุรกิจและ Workflow", "เปรียบเทียบ Solution และแนะนำเทคโนโลยี", "ขอบเขตและเกณฑ์รับมอบที่จัดลำดับแล้ว", "สถาปัตยกรรม Roadmap ความเสี่ยง และข้อเสนอด้านต้นทุน"],
+    outcomes: ["จุดเริ่มต้นที่ชัดเจน", "เทคโนโลยีที่ตรงกับปัญหา", "แผนส่งมอบที่ทุกฝ่ายเข้าใจตรงกัน"],
   },
   "web-application-development": {
-    title: "พัฒนา Web Application",
-    seoTitle: "รับพัฒนา Web Application",
-    copy: "สร้างเว็บแพลตฟอร์มที่เข้าถึงได้ ประสิทธิภาพสูง และออกแบบรอบ Workflow ของลูกค้า ข้อมูล และทีมงานจริง",
-    intro: "ออกแบบและพัฒนาแบบครบวงจรสำหรับผลิตภัณฑ์ลูกค้า แพลตฟอร์มปฏิบัติการ Dashboard, CMS และเครื่องมือภายในองค์กร",
-    fit: ["กระบวนการธุรกิจที่ทำด้วยมือควรถูกเปลี่ยนเป็นเว็บแพลตฟอร์มที่เชื่อถือได้", "แอปเดิมต้องการสร้างใหม่ให้ดูแลต่อได้", "ผลิตภัณฑ์ต้องการ API ที่ปลอดภัย Permission และ Workflow ของข้อมูล"],
-    deliverables: ["หน้าจอ Responsive และ Design System ที่นำกลับมาใช้ได้", "Backend API, Database Design และ Access Control", "Automated Check, Deployment Pipeline และ Environment", "Source Code เอกสารเทคนิค และการส่งมอบระบบ"],
-    outcomes: ["รากฐานผลิตภัณฑ์ที่ดูแลต่อได้", "การทำงานที่รวดเร็วขึ้น", "พร้อมใช้งานบน Production"],
+    title: "Web Application และ Business Platform",
+    seoTitle: "รับพัฒนา Web Application และ Business Platform",
+    copy: "พัฒนาแอปสำหรับลูกค้าและระบบธุรกิจ เช่น CRM, CMS, PMS, Portal, Dashboard และระบบภายในองค์กร",
+    intro: "ให้คำปรึกษา ออกแบบ และพัฒนา Web Application แบบครบวงจร เพื่อเชื่อมลูกค้า ทีมงาน Workflow และข้อมูลไว้ในแพลตฟอร์มที่ดูแลต่อได้",
+    tags: ["Web Application", "CRM / CMS / PMS", "Portal และ API"],
+    fit: ["กระบวนการธุรกิจที่ทำด้วยมือควรถูกเปลี่ยนเป็นแพลตฟอร์มดิจิทัลที่เชื่อถือได้", "องค์กรต้องการ CRM, CMS, PMS, Portal, Dashboard หรือระบบภายในที่ออกแบบเฉพาะ", "ระบบ Legacy ต้องการปรับปรุงให้ปลอดภัยและดูแลต่อได้"],
+    deliverables: ["วิเคราะห์ Workflow และออกแบบสถาปัตยกรรมแพลตฟอร์ม", "หน้าจอ Responsive และ Design System ที่นำกลับมาใช้ได้", "Backend API, Database, Integration และ Access Control", "Deployment, Source Code, เอกสาร และการส่งมอบระบบ"],
+    outcomes: ["Workflow ธุรกิจที่เชื่อมต่อกัน", "ทำงานเร็วขึ้นและเห็นข้อมูลชัดขึ้น", "แพลตฟอร์มที่พร้อมพัฒนาต่อ"],
   },
   "mobile-iot-development": {
-    title: "Mobile และ Connected Product",
-    seoTitle: "รับพัฒนา Mobile App และ IoT",
-    copy: "พัฒนาแอปข้ามแพลตฟอร์มและระบบเชื่อมต่อที่ทำงานร่วมกับอุปกรณ์ Sensor และข้อมูลแบบ Real-time",
-    intro: "วิศวกรรมผลิตภัณฑ์ Mobile สำหรับทีมที่ต้องการ Device Integration, Field Workflow หรือการส่งแอปขึ้น Store อย่างมั่นใจ",
+    title: "Mobile Application และ IoT",
+    seoTitle: "รับพัฒนา Mobile Application และระบบ IoT",
+    copy: "พัฒนา Mobile Application และระบบ IoT ที่เชื่อมผู้ใช้ อุปกรณ์ Sensor, Field Workflow และข้อมูล Real-time เข้าด้วยกัน",
+    intro: "ให้คำปรึกษาและพัฒนาผลิตภัณฑ์สำหรับองค์กรที่ต้องการ Mobile Application, Connected Device Workflow หรือการส่งแอปขึ้น Store อย่างมั่นใจ",
+    tags: ["Mobile Application", "IoT และ BLE", "Connected System"],
     fit: ["แอปต้องเชื่อมต่อ Bluetooth หรืออุปกรณ์ IoT", "แอปเดิมต้องปรับปรุงและเตรียมขึ้น Store", "Web, Mobile และ Backend ต้องทำงานเป็นระบบเดียวกัน"],
     deliverables: ["แอป Mobile แบบ Cross-platform", "การเชื่อมต่อ BLE อุปกรณ์ หรือบริการภายนอก", "การ Sync กับ Backend และระบบผู้ใช้ที่ปลอดภัย", "การเตรียม Release สำหรับ Google Play และ App Store"],
     outcomes: ["Codebase เดียวที่ดูแลต่อได้", "Workflow อุปกรณ์ที่เชื่อถือได้", "แอปพร้อม Release"],
   },
   "ai-development": {
-    title: "ระบบ AI และข้อมูล",
-    seoTitle: "รับพัฒนา AI, LLM และ RAG",
-    copy: "พัฒนา AI Assistant, RAG และ Computer Vision ที่ยึดโยงกับข้อมูลและบริบทการทำงานขององค์กร",
-    intro: "วิศวกรรม Applied AI สำหรับองค์กรที่ต้องการมากกว่า Demo ทั้ง Data Flow ที่เชื่อถือได้ Citation, Guardrail และหน้าจอสำหรับใช้งานจริง",
+    title: "AI Product และ AI Chatbot",
+    seoTitle: "รับพัฒนา AI Product และ AI Chatbot",
+    copy: "พัฒนา AI Product, Chatbot, Assistant, RAG และ Intelligent Workflow ที่ออกแบบรอบข้อมูล ผู้ใช้ และบริบทขององค์กร",
+    intro: "ให้คำปรึกษาและพัฒนา AI สำหรับองค์กรที่ต้องการเปลี่ยนไอเดียหรือการทดลองให้เป็นผลิตภัณฑ์ Production ที่ใช้งานได้ มีการกำกับดูแล และวัดผลได้",
+    tags: ["AI Product", "Chatbot และ RAG", "Intelligent Workflow"],
     fit: ["ทีมต้องการ Assistant ที่ตอบจากเอกสารที่อนุมัติแล้ว", "Workflow สามารถใช้ประโยชน์จากโมเดลภาษา ภาพ หรือเสียง", "Prototype AI ต้องถูกพัฒนาเป็นผลิตภัณฑ์ที่เชื่อถือได้"],
     deliverables: ["ประเมิน Use Case และความพร้อมของข้อมูล", "Pipeline สำหรับ Retrieval, Ingestion, Prompt และ Evaluation", "หน้าจอแอป API และ Model Integration", "Observability, Safeguard และเอกสาร Deployment"],
     outcomes: ["AI ที่ผูกกับงานจริง", "ข้อมูลอ้างอิงที่ตรวจสอบย้อนกลับได้", "เส้นทางสู่ Production ที่วัดผลได้"],
   },
   "cloud-devops-support": {
-    title: "Cloud, DevOps และการดูแลระบบ",
-    seoTitle: "บริการ Cloud, DevOps และดูแลซอฟต์แวร์",
-    copy: "วางระบบ Production, Delivery Automation, Monitoring และการดูแลทางวิศวกรรมอย่างต่อเนื่องเพื่อลดความเสี่ยงในการปฏิบัติการ",
-    intro: "ชั้นการส่งมอบที่ใช้งานได้จริงสำหรับทีมที่ต้องการ Release ซ้ำได้ ระบบ Production ที่แข็งแรงขึ้น หรือการพัฒนาผลิตภัณฑ์ต่อเนื่อง",
+    title: "Cloud, Server และ DevOps",
+    seoTitle: "ที่ปรึกษา Cloud, Server และ DevOps",
+    copy: "วางสถาปัตยกรรม Cloud และ Server, Deployment Automation, Monitoring และการดูแลระบบให้ซอฟต์แวร์ทำงานได้อย่างเชื่อถือได้",
+    intro: "ให้คำปรึกษาและวางระบบ Infrastructure สำหรับองค์กรที่ต้องการเลือก Hosting ให้เหมาะสม ทำ Release ซ้ำได้ เพิ่มความแข็งแรงของ Production หรือดูแลระบบต่อเนื่อง",
+    tags: ["Cloud และ Server", "DevOps และ CI/CD", "Monitoring และ Support"],
     fit: ["การ Release ยังทำด้วยมือ เปราะบาง หรือทำซ้ำได้ยาก", "ระบบ Production ต้องปรับปรุง Performance หรือ Reliability", "ผลิตภัณฑ์ต้องการพาร์ตเนอร์วิศวกรรมที่รับผิดชอบหลังเปิดใช้งาน"],
     deliverables: ["ตรวจสอบ Cloud และ Environment", "Containerization และ CI/CD Automation", "Logging, Monitoring, Backup และแผน Recovery", "แผน Maintenance และ Improvement Backlog ที่มีเอกสาร"],
     outcomes: ["Release ที่ทำซ้ำได้", "มองเห็นสุขภาพของ Production", "ลดความเสี่ยงในการส่งต่องาน"],
@@ -126,7 +131,7 @@ export const localizedStandards = {
 
 export const localizedFaqs = {
   en: null,
-  th: [["Yousan เป็นฟรีแลนซ์หรือบริษัท?", "Yousan เป็นบริษัทพัฒนาซอฟต์แวร์แบบ founder-led โดย Pongchanok เป็นผู้นำด้านผลิตภัณฑ์และวิศวกรรมโดยตรง และเพิ่มผู้เชี่ยวชาญที่ไว้ใจได้เมื่องานต้องการกำลังด้าน Design หรือ Engineering เพิ่ม"], ["โปรเจกต์แบบไหนเหมาะกับ Yousan?", "จุดแข็งคือ Web Platform, Mobile และ IoT, AI Assistant, เครื่องมือปฏิบัติการ, System Modernization และ MVP ที่มีความซับซ้อนทางเทคนิค"], ["ทำงานร่วมกับทีมเดิมได้ไหม?", "ได้ Yousan สามารถรับผิดชอบ Product Stream, นำ Technical Workstream หรือเข้าร่วมกับทีม Product, Design และ Engineering เดิม"], ["คิดราคาอย่างไร?", "จะเสนอราคาหลังเข้าใจเป้าหมาย ขอบเขต ความเสี่ยง และรูปแบบการส่งมอบ โดยทำได้ทั้งตาม Milestone หรือ Engagement รายเดือน"], ["ใครเป็นเจ้าของ Source Code?", "ความเป็นเจ้าของ License, Payment Milestone และเงื่อนไขส่งมอบจะถูกระบุในข้อเสนอและสัญญาก่อนเริ่มงาน"], ["มีบริการหลังเปิดใช้งานไหม?", "มี สามารถกำหนด Launch Support, Maintenance, Monitoring และการพัฒนาต่อเป็น Engagement หลังส่งมอบได้"]],
+  th: [["Yousan เป็นฟรีแลนซ์หรือบริษัท?", "Yousan คือทีมที่ปรึกษาและพัฒนาซอฟต์แวร์แบบ founder-led โดย Pongchanok ดูแลด้านเทคโนโลยีและวิศวกรรมโดยตรง และเพิ่มผู้เชี่ยวชาญด้าน Product, Design หรือ Engineering ตามขอบเขตงาน"], ["องค์กรแบบไหนเหมาะกับ Yousan?", "เราทำงานกับองค์กรทุกขนาดที่ต้องการเริ่มใช้เทคโนโลยี เปลี่ยน Workflow ที่ทำด้วยมือ ปรับปรุงระบบเดิม หรือสร้างผลิตภัณฑ์ดิจิทัลใหม่"], ["ทำงานร่วมกับทีมเดิมได้ไหม?", "ได้ Yousan สามารถรับผิดชอบ Product Stream, นำ Technical Workstream หรือเข้าร่วมกับทีม Product, Design และ Engineering เดิม"], ["คิดราคาอย่างไร?", "จะเสนอราคาหลังเข้าใจเป้าหมาย ขอบเขต ความเสี่ยง และรูปแบบการส่งมอบ โดยทำได้ทั้งตาม Milestone หรือ Engagement รายเดือน"], ["ใครเป็นเจ้าของ Source Code?", "ความเป็นเจ้าของ License, Payment Milestone และเงื่อนไขส่งมอบจะถูกระบุในข้อเสนอและสัญญาก่อนเริ่มงาน"], ["มีบริการหลังเปิดใช้งานไหม?", "มี สามารถกำหนด Launch Support, Maintenance, Monitoring และการพัฒนาต่อเป็น Engagement หลังส่งมอบได้"]],
 } as const;
 
 export const localizedFounderExperience = {
