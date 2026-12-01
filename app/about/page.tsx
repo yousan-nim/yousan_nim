@@ -2,7 +2,8 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { ContactCta } from "@/components/site/ContactCta";
 import { ArrowUpRight } from "@/components/site/Icons";
 import { PageHero } from "@/components/site/PageHero";
-import { founderExperience, site, technologies } from "@/data/site";
+import { TechnologyRail } from "@/components/site/TechnologyRail";
+import { founderExperience, site } from "@/data/site";
 import { createPageMetadata } from "@/lib/seo";
 
 export const metadata = createPageMetadata({
@@ -50,7 +51,7 @@ export default function AboutPage() {
           <div><p className="kicker">Education</p><h2>Engineering foundation.</h2></div>
           <div className="education-card"><span>2017–2021</span><h3>B.Eng. Electronics &amp; Telecommunication Engineering</h3><p>King Mongkut&apos;s University of Technology Thonburi (KMUTT)</p><small>Followed by graduate research and teaching-assistant work in electrical engineering, computer vision, and speech AI.</small></div>
         </div>
-        <div className="tech-rail" aria-label="Core technology"><div>{[...technologies, ...technologies].map((item, index) => <span key={`${item}-${index}`}>{item}</span>)}</div></div>
+        <TechnologyRail label="Technology from the founder’s experience" />
       </section>
       <ContactCta />
     </>

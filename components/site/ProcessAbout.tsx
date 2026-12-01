@@ -1,7 +1,8 @@
 import { ArrowUpRight } from "@/components/site/Icons";
+import { TechnologyRail } from "@/components/site/TechnologyRail";
 import { commonCopy, type Locale } from "@/data/i18n-common";
 import { localizedProcess } from "@/data/i18n-content";
-import { process, technologies } from "@/data/site";
+import { process } from "@/data/site";
 
 export function ProcessAbout({ locale = "en" }: { locale?: Locale }) {
   const copy = commonCopy[locale].home;
@@ -39,9 +40,7 @@ export function ProcessAbout({ locale = "en" }: { locale?: Locale }) {
             </div>
           </div>
         </div>
-        <div className="tech-rail" aria-label="Core technology">
-          <div>{[...technologies, ...technologies].map((item, index) => <span key={`${item}-${index}`}>{item}</span>)}</div>
-        </div>
+        <TechnologyRail label={locale === "th" ? "เทคโนโลยีจากประสบการณ์ของทีม" : "Technology from the team’s experience"} />
       </section>
     </>
   );

@@ -2,8 +2,9 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { ContactCta } from "@/components/site/ContactCta";
 import { ArrowUpRight } from "@/components/site/Icons";
 import { PageHero } from "@/components/site/PageHero";
+import { TechnologyRail } from "@/components/site/TechnologyRail";
 import { localizedFounderExperience } from "@/data/i18n-content";
-import { site, technologies } from "@/data/site";
+import { site } from "@/data/site";
 import { createPageMetadata } from "@/lib/seo";
 
 export const metadata = createPageMetadata({
@@ -52,7 +53,7 @@ export default function ThaiAboutPage() {
           <div><p className="kicker">การศึกษา</p><h2>รากฐานด้านวิศวกรรม</h2></div>
           <div className="education-card"><span>2017–2021</span><h3>วิศวกรรมศาสตรบัณฑิต อิเล็กทรอนิกส์และโทรคมนาคม</h3><p>มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี (KMUTT)</p><small>ต่อยอดด้วยงานวิจัยระดับบัณฑิตศึกษาและงานผู้ช่วยสอนด้านวิศวกรรมไฟฟ้า Computer Vision และ Speech AI</small></div>
         </div>
-        <div className="tech-rail" aria-label="เทคโนโลยีหลัก"><div>{[...technologies, ...technologies].map((item, index) => <span key={`${item}-${index}`}>{item}</span>)}</div></div>
+        <TechnologyRail label="เทคโนโลยีจากประสบการณ์ของผู้ก่อตั้ง" />
       </section>
       <ContactCta locale="th" />
     </>

@@ -304,9 +304,11 @@ html[data-theme="light"] .theme-toggle-thumb { transform: translateX(0); }
 .about-details dt { color: rgba(23,32,0,.62); font-family: var(--font-mono),monospace; font-size: .61rem; letter-spacing: .06em; text-transform: uppercase; }
 .about-details dd { margin: 0; font-size: .82rem; font-weight: 600; }
 .tech-rail { overflow: hidden; margin-top: clamp(5rem,9vw,8rem); padding-block: 1.1rem; background: var(--signal-ink); color: var(--signal); }
-.tech-rail > div { display: flex; width: max-content; animation: rail 32s linear infinite; }
-.tech-rail span { display: inline-flex; align-items: center; font-family: var(--font-mono),monospace; font-size: .66rem; letter-spacing: .05em; text-transform: uppercase; }
-.tech-rail span::after { width: .35rem; height: .35rem; margin-inline: 2.2rem; border-radius: 50%; background: var(--orange); content: ""; }
+.tech-rail-track { display: flex; width: max-content; animation: rail 32s linear infinite; }
+.tech-rail-group { display: flex; width: max-content; margin: 0; padding: 0; flex: none; list-style: none; }
+.tech-rail-item { display: inline-flex; align-items: center; font-family: var(--font-mono),monospace; font-size: .66rem; letter-spacing: .05em; text-transform: uppercase; white-space: nowrap; }
+.tech-rail-logo { width: 1.15rem; height: 1.15rem; margin-right: .65rem; fill: currentColor; flex: none; }
+.tech-rail-item::after { width: .35rem; height: .35rem; margin-inline: 2.2rem; border-radius: 50%; background: var(--orange); content: ""; flex: none; }
 @keyframes rail { to { transform: translateX(-50%); } }
 
 /* Engagements, standards, and FAQ */
@@ -652,5 +654,7 @@ footer { border-top: 1px solid var(--footer-line); background: var(--footer-bg);
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *,*::before,*::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
-  .tech-rail > div { animation: none; }
+  .tech-rail { overflow-x: auto; }
+  .tech-rail-track { animation: none; }
+  .tech-rail-group[aria-hidden="true"] { display: none; }
 }
