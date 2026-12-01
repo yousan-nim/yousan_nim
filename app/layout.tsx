@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { site } from "@/data/site";
 import "./globals.css";
 
 const sans = Geist({ variable: "--font-sans", subsets: ["latin"] });
 const mono = Geist_Mono({ variable: "--font-mono", subsets: ["latin"] });
-const siteUrl = "https://yousan-nim.com";
 const themeScript = `
   (function () {
     try {
@@ -16,34 +17,69 @@ const themeScript = `
 `;
 
 export const metadata: Metadata = {
-  metadataBase: new URL(siteUrl),
-  title: "Yousan — Product Engineering Studio",
-  description: "An independent software studio building web platforms, mobile products, and AI experiences from strategy to production.",
-  keywords: ["software studio", "product engineering", "web development", "AI development", "Bangkok software developer"],
-  authors: [{ name: "Pongchanok Nuamteam", url: siteUrl }],
+  metadataBase: new URL(site.url),
+  title: {
+    default: "Software Development Company in Thailand | Yousan",
+    template: "%s | Yousan",
+  },
+  description: site.description,
+  applicationName: site.companyName,
+  authors: [{ name: site.founder, url: `${site.url}/about` }],
+  creator: site.founder,
+  publisher: site.companyName,
+  category: "Software development",
   alternates: { canonical: "/" },
   openGraph: {
-    title: "Yousan — Product Engineering Studio",
-    description: "Strategy, design, and engineering for ambitious digital products.",
-    url: siteUrl,
-    siteName: "Yousan",
+    title: "Software Development Company in Thailand | Yousan",
+    description: site.description,
+    url: site.url,
+    siteName: site.companyName,
+    locale: "en_US",
     type: "website",
   },
   twitter: {
-    card: "summary",
-    title: "Yousan — Product Engineering Studio",
-    description: "Strategy, design, and engineering for ambitious digital products.",
+    card: "summary_large_image",
+    title: "Software Development Company in Thailand | Yousan",
+    description: site.description,
   },
+  robots: { index: true, follow: true },
 };
 
 const structuredData = {
   "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  name: "Yousan",
-  url: siteUrl,
-  description: "An independent product engineering studio for web, mobile, and AI products.",
-  founder: { "@type": "Person", name: "Pongchanok Nuamteam", alternateName: "Yousan Nim" },
-  areaServed: "Worldwide",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": `${site.url}/#organization`,
+      name: site.companyName,
+      alternateName: site.name,
+      url: site.url,
+      logo: `${site.url}/icon.svg`,
+      description: site.description,
+      email: site.email,
+      founder: { "@id": `${site.url}/#founder` },
+      areaServed: ["Thailand", "Worldwide"],
+      sameAs: [site.linkedin, site.github],
+    },
+    {
+      "@type": "Person",
+      "@id": `${site.url}/#founder`,
+      name: site.founder,
+      alternateName: "Yousan Nim",
+      jobTitle: "Founder & Lead Software Engineer",
+      url: `${site.url}/about`,
+      sameAs: [site.linkedin, site.github],
+      worksFor: { "@id": `${site.url}/#organization` },
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${site.url}/#website`,
+      name: site.companyName,
+      url: site.url,
+      publisher: { "@id": `${site.url}/#organization` },
+      inLanguage: "en",
+    },
+  ],
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
@@ -53,7 +89,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
       <body className={`${sans.variable} ${mono.variable}`}>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />
+        <JsonLd data={structuredData} />
         {children}
       </body>
     </html>
