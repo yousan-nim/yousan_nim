@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { ContactCta } from "@/components/site/ContactCta";
+import { IrisCaseStudyMedia } from "@/components/site/IrisCaseStudyMedia";
 import { PageHero } from "@/components/site/PageHero";
 import { ProjectLinks } from "@/components/site/ProjectLinks";
 import { ProjectVisual } from "@/components/site/ProjectVisual";
@@ -50,6 +51,7 @@ export default async function ThaiProjectPage({ params }: Props) {
         <div className="container"><ProjectVisual title={project.title} visual={project.visual} className="case-visual" /></div>
         <div className="container case-meta"><div><span>บริบท</span><strong>{project.context}</strong></div><div><span>ความรับผิดชอบ</span><strong>{project.role}</strong></div></div>
         <div className="container metric-grid">{project.metrics.map(([value, label]) => <div key={label}><strong>{value}</strong><span>{label}</span></div>)}</div>
+        {project.slug === "iris-line-commerce-assistant" ? <IrisCaseStudyMedia locale="th" /> : null}
         <div className="container case-narrative">
           <section><p className="kicker">01 / ความท้าทาย</p><h2>สิ่งที่ต้องเปลี่ยนแปลง</h2><p>{project.challenge}</p></section>
           <section><p className="kicker">02 / แนวทาง</p><h2>วิธีพางานไปข้างหน้า</h2><ol className="number-list">{project.approach.map((item, index) => <li key={item}><span>0{index + 1}</span>{item}</li>)}</ol></section>
