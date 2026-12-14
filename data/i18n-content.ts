@@ -108,6 +108,17 @@ const thaiProjects: Record<ProjectSlug, {
     result: "ส่งมอบแพลตฟอร์มแบบครบวงจร พร้อมผู้รับผิดชอบที่ชัดเจนตั้งแต่ Product Discovery, Architecture, Engineering จนถึง Deployment",
     metrics: [["3", "วิศวกรในทีม"], ["ครบวงจร", "รับผิดชอบการส่งมอบ"], ["Role-based", "Admin Workflow"]],
   },
+  "iris-line-commerce-assistant": {
+    title: "IRIS ผู้ช่วยขายสินค้าผ่าน LINE", category: "AI / Commerce Automation",
+    copy: "ผู้ช่วยขายสินค้าผ่าน LINE ที่เปลี่ยนบทสนทนาภาษาไทยเป็นคำตอบจากข้อมูลจริง การจัดการตะกร้า ออเดอร์เก็บเงินปลายทาง และใบเสนอราคา PDF ที่ปลอดภัย",
+    outcome: "ส่งมอบ Prototype ครบ Flow ตั้งแต่ LINE จนถึงออเดอร์",
+    context: "Portfolio Prototype สำหรับ SME ไทยที่ตอบคำถามสินค้าและรับออเดอร์ผ่าน LINE ด้วยมือ",
+    role: "ออกแบบและพัฒนาระบบ AI แบบ Full-stack ครอบคลุม Product, LLM Orchestration, Frontend, Backend, Data, Security และ Deployment",
+    challenge: "ธุรกิจจัดจำหน่ายขนาดเล็กเสียเวลาและเสี่ยงเกิดข้อผิดพลาด เมื่อทีมงานต้องตอบคำถามสินค้า เช็กสต็อก คัดลอกที่อยู่ คำนวณยอด และทำใบเสนอราคาผ่านเครื่องมือที่ไม่เชื่อมต่อกัน",
+    approach: ["ใช้ OpenAI Tool Loop ทำความเข้าใจเจตนาและความกำกวมของภาษาไทย โดยให้โค้ดที่กำหนดแน่นอนเป็นผู้ควบคุมตัวตน ราคา สต็อก ยอดรวม และการอนุมัติ", "สร้าง Journey ร่วมกันระหว่าง LINE และ LIFF สำหรับค้นหาสินค้า จัดการตะกร้า บันทึกที่อยู่ และ Checkout แบบเก็บเงินปลายทางด้วยการยืนยันครั้งเดียว", "ป้องกันธุรกรรมด้วยการยืนยันตัวตน LINE, Strict Schema, Database RPC ที่กันการทำซ้ำ, การเช็กสต็อกอีกครั้ง และลิงก์ใบเสนอราคาที่ผูกกับเจ้าของ"],
+    result: "Prototype ที่ Deploy แล้วทำงานครบตั้งแต่คำขอสินค้าด้วยภาษาพูด ไปจนถึงออเดอร์ที่กันการสร้างซ้ำและใบเสนอราคา PDF ภาษาไทย พร้อม Automated Test 144 รายการ",
+    metrics: [["7", "AI Tool แบบ Strict"], ["144", "Automated Test"], ["ครบ Flow", "LINE ถึง PDF"]],
+  },
 };
 
 export const localizedProcess = {

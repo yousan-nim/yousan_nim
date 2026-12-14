@@ -44,7 +44,7 @@ export const services = [
     fit: ["A manual business process needs a reliable digital platform.", "Your organization needs a CRM, CMS, PMS, portal, dashboard, or tailored internal system.", "A legacy application needs a secure and maintainable modernization."],
     deliverables: ["Workflow and platform architecture", "Responsive interface and reusable design system", "Backend APIs, database, integrations, and access control", "Deployment, source code, documentation, and handover"],
     outcomes: ["Connected business workflows", "Faster operations and clearer data", "A platform ready to evolve"],
-    relatedProjectSlugs: ["smart-building-iot-platform", "discovery-influencer-platform"],
+    relatedProjectSlugs: ["smart-building-iot-platform", "discovery-influencer-platform", "iris-line-commerce-assistant"],
   },
   {
     index: "03",
@@ -70,7 +70,7 @@ export const services = [
     fit: ["Teams need an assistant that answers from approved documents.", "A workflow can benefit from language, vision, or speech models.", "An AI prototype needs to become a dependable product experience."],
     deliverables: ["AI use-case and data-readiness assessment", "Retrieval, ingestion, prompting, and evaluation pipeline", "Application interface, APIs, and model integrations", "Observability, safeguards, and deployment documentation"],
     outcomes: ["AI tied to a real workflow", "Traceable source data", "A measurable production path"],
-    relatedProjectSlugs: ["fht-ai-human"],
+    relatedProjectSlugs: ["fht-ai-human", "iris-line-commerce-assistant"],
   },
   {
     index: "05",
@@ -98,7 +98,7 @@ export const projects = [
     approach: ["Rebuilt core frontend and backend workflows around maintainable TypeScript services.", "Introduced request deduplication and caching to reduce avoidable API traffic.", "Streamed live operational updates through Server-Sent Events and strengthened access control."],
     result: "The rebuilt platform served three B2B clients, cut worst-case API latency by roughly 75%, and reduced API calls by approximately 33%.",
     metrics: [["3", "B2B clients"], ["~75%", "lower worst-case latency"], ["~33%", "fewer API calls"]],
-    stack: ["React", "TypeScript", "Node.js / Koa", "PostgreSQL", "SSE", "JWT"], visual: "building",
+    stack: ["React", "TypeScript", "Node.js / Koa", "PostgreSQL", "SSE", "JWT"], visual: "building", links: null,
   },
   {
     index: "02", slug: "connected-healthcare-app", title: "Connected Healthcare App", category: "Mobile / Healthcare",
@@ -109,7 +109,7 @@ export const projects = [
     approach: ["Modernized the React Native application and its connected product workflows.", "Integrated and validated multi-vendor BLE device communication.", "Prepared the application for production distribution across both major mobile stores."],
     result: "The application shipped to Google Play and the App Store with connected health-device workflows ready for real users.",
     metrics: [["2", "mobile platforms"], ["Multi-vendor", "BLE integration"], ["Production", "store release"]],
-    stack: ["React Native", "TypeScript", "BLE", "Node.js", "PostgreSQL"], visual: "health",
+    stack: ["React Native", "TypeScript", "BLE", "Node.js", "PostgreSQL"], visual: "health", links: null,
   },
   {
     index: "03", slug: "fht-ai-human", title: "FHT AI Human", category: "AI / Live experience",
@@ -120,7 +120,7 @@ export const projects = [
     approach: ["Built a custom document retrieval and response pipeline around OpenAI language models.", "Connected the AI layer to a production web experience designed for live interaction.", "Prepared and deployed the system for the constraints of an in-person event environment."],
     result: "The assistant was delivered as a live experience on an 86-inch Holovue holographic display at FHT 2025.",
     metrics: [["86-inch", "holographic display"], ["RAG", "grounded retrieval"], ["Live", "event deployment"]],
-    stack: ["Next.js", "OpenAI", "RAG", "MongoDB", "AWS"], visual: "ai",
+    stack: ["Next.js", "OpenAI", "RAG", "MongoDB", "AWS"], visual: "ai", links: null,
   },
   {
     index: "04", slug: "discovery-influencer-platform", title: "Discovery Influencer Platform", category: "Platform / Data",
@@ -131,7 +131,22 @@ export const projects = [
     approach: ["Led product and technical discovery with a three-person engineering team.", "Designed backend services for discovery, campaign matching, reporting, and admin queues.", "Carried the product through implementation, deployment, and team handover."],
     result: "A unified platform was delivered end to end with clear ownership across product discovery, architecture, engineering, and deployment.",
     metrics: [["3", "engineers led"], ["End-to-end", "delivery ownership"], ["Role-based", "admin workflow"]],
-    stack: ["Next.js", "Elysia / Bun", "PostgreSQL", "Prisma", "Docker", "GCP"], visual: "network",
+    stack: ["Next.js", "Elysia / Bun", "PostgreSQL", "Prisma", "Docker", "GCP"], visual: "network", links: null,
+  },
+  {
+    index: "05", slug: "iris-line-commerce-assistant", title: "IRIS LINE Commerce Assistant", category: "AI / Commerce automation",
+    copy: "A working LINE commerce assistant that turns natural Thai conversations into grounded product answers, cart updates, COD orders, and secure PDF quotations.",
+    outcome: "Delivered an end-to-end LINE-to-order prototype", context: "Portfolio prototype for a Thai SME handling product questions and orders manually through LINE",
+    role: "Independent full-stack AI engineering across product design, LLM orchestration, frontend, backend, data, security, and deployment",
+    challenge: "A small distributor can lose time and accuracy when staff repeatedly answer product questions, check stock, copy addresses, calculate totals, and prepare quotations across disconnected tools.",
+    approach: ["Used an OpenAI tool loop for Thai intent and ambiguity while keeping identity, price, stock, totals, and authorization in deterministic code.", "Built a shared LINE and LIFF journey for product discovery, cart management, address capture, and one-confirmation cash-on-delivery checkout.", "Protected every transaction with verified LINE identity, strict schemas, replay-safe database RPCs, stock rechecks, and owner-scoped quotation links."],
+    result: "The deployed prototype completes the full journey from a conversational product request to an idempotent order and Thai PDF quotation, backed by 144 automated tests.",
+    metrics: [["7", "strict AI tools"], ["144", "automated tests"], ["End-to-end", "LINE-to-PDF flow"]],
+    stack: ["Next.js", "TypeScript", "OpenAI", "Supabase", "PostgreSQL", "LINE / LIFF"], visual: "commerce",
+    links: {
+      demo: "https://iris.yousan-nim.com/liff/products",
+      source: "https://github.com/yousan-nim/IRIS-DEMO",
+    },
   },
 ] as const;
 

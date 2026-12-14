@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { ContactCta } from "@/components/site/ContactCta";
 import { PageHero } from "@/components/site/PageHero";
+import { ProjectLinks } from "@/components/site/ProjectLinks";
 import { ProjectVisual } from "@/components/site/ProjectVisual";
 import { localizeProject } from "@/data/i18n-content";
 import { getProject, projects, site } from "@/data/site";
@@ -42,7 +43,9 @@ export default async function ThaiProjectPage({ params }: Props) {
     <>
       <JsonLd data={jsonLd} />
       <nav className="container breadcrumb" aria-label="เส้นทางนำทาง"><a href="/th">หน้าแรก</a><span>/</span><a href="/th/work">ผลงาน</a><span>/</span><span aria-current="page">{project.title}</span></nav>
-      <PageHero eyebrow={project.category} title={<>{project.title}: <em>{project.outcome}</em></>} intro={project.copy} />
+      <PageHero eyebrow={project.category} title={<>{project.title}: <em>{project.outcome}</em></>} intro={project.copy}>
+        <ProjectLinks links={project.links} locale="th" />
+      </PageHero>
       <section className="case-study">
         <div className="container"><ProjectVisual title={project.title} visual={project.visual} className="case-visual" /></div>
         <div className="container case-meta"><div><span>บริบท</span><strong>{project.context}</strong></div><div><span>ความรับผิดชอบ</span><strong>{project.role}</strong></div></div>

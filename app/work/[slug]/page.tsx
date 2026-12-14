@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { ContactCta } from "@/components/site/ContactCta";
 import { PageHero } from "@/components/site/PageHero";
+import { ProjectLinks } from "@/components/site/ProjectLinks";
 import { ProjectVisual } from "@/components/site/ProjectVisual";
 import { getProject, projects, site } from "@/data/site";
 import { createPageMetadata } from "@/lib/seo";
@@ -39,7 +40,9 @@ export default async function ProjectPage({ params }: Props) {
     <>
       <JsonLd data={jsonLd} />
       <nav className="container breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/work">Work</a><span>/</span><span aria-current="page">{project.title}</span></nav>
-      <PageHero eyebrow={project.category} title={<>{project.title}: <em>{project.outcome}</em></>} intro={project.copy} />
+      <PageHero eyebrow={project.category} title={<>{project.title}: <em>{project.outcome}</em></>} intro={project.copy}>
+        <ProjectLinks links={project.links} />
+      </PageHero>
       <section className="case-study">
         <div className="container"><ProjectVisual title={project.title} visual={project.visual} className="case-visual" /></div>
         <div className="container case-meta"><div><span>Context</span><strong>{project.context}</strong></div><div><span>Responsibility</span><strong>{project.role}</strong></div></div>

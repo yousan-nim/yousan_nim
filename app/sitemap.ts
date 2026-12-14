@@ -9,8 +9,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     const alternates = { languages: { en: englishUrl, th: thaiUrl, "x-default": englishUrl } };
 
     return [
-      { url: englishUrl, lastModified: new Date("2026-12-02"), alternates },
-      { url: thaiUrl, lastModified: new Date("2026-12-02"), alternates },
+      { url: englishUrl, lastModified: new Date("2026-12-14"), alternates },
+      { url: thaiUrl, lastModified: new Date("2026-12-14"), alternates },
     ];
   });
 
